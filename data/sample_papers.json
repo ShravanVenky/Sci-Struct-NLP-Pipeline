@@ -1,0 +1,122 @@
+[
+  {
+    "paper_id": "P001",
+    "title": "Attention-Augmented Graph Neural Networks for Molecular Property Prediction",
+    "abstract": "Molecular property prediction is a central task in computational chemistry. We evaluate a message-passing graph neural network with attention pooling on MoleculeNet, QM9, and ESOL. In controlled experiments, the model improves RMSE by 12% on QM9 and increases ROC-AUC by 4.1 points on MoleculeNet classification tasks relative to strong descriptor baselines. We show that learned molecular substructures transfer across low-data assays and support more reliable screening. A limitation is that scaffold-split performance remains sensitive to rare functional groups.",
+    "expected": {
+      "methods": [
+        "message-passing graph neural network",
+        "attention pooling"
+      ],
+      "datasets": [
+        "MoleculeNet",
+        "QM9",
+        "ESOL"
+      ],
+      "key_claims": [
+        "learned molecular substructures transfer across low-data assays",
+        "graph neural representations support more reliable screening"
+      ],
+      "results": [
+        "improves RMSE by 12% on QM9",
+        "increases ROC-AUC by 4.1 points on MoleculeNet classification tasks"
+      ],
+      "paper_type": "empirical"
+    }
+  },
+  {
+    "paper_id": "P002",
+    "title": "SciLayout-IE: Schema-Aware Parsing of Scientific Documents with Layout Transformers",
+    "abstract": "Scientific document parsing requires integrating text, layout, and section structure. We introduce SciLayout-IE, a schema-aware parser that combines a layout-aware transformer, section segmentation, sequence labeling, and constrained JSON decoding. Evaluated on PubLayNet, arXiv-DocSet, and CiteWorth, the system achieves 0.82 macro-F1 for method span extraction and reduces invalid JSON outputs by 37%. The results demonstrate that schema-first extraction improves reliability for downstream scientific knowledge bases. The main limitation is reduced recall on scanned PDFs with noisy OCR.",
+    "expected": {
+      "methods": [
+        "layout-aware transformer",
+        "section segmentation",
+        "sequence labeling",
+        "constrained JSON decoding"
+      ],
+      "datasets": [
+        "PubLayNet",
+        "arXiv-DocSet",
+        "CiteWorth"
+      ],
+      "key_claims": [
+        "schema-first extraction improves reliability for downstream scientific knowledge bases"
+      ],
+      "results": [
+        "achieves 0.82 macro-F1 for method span extraction",
+        "reduces invalid JSON outputs by 37%"
+      ],
+      "paper_type": "methods"
+    }
+  },
+  {
+    "paper_id": "P003",
+    "title": "A Survey of LLM Agents for Scientific Discovery",
+    "abstract": "Large language model agents are increasingly used to plan experiments, call tools, and synthesize scientific hypotheses. This survey reviews 118 papers on agentic AI for scientific discovery and organizes them into a taxonomy covering retrieval-augmented generation, tool use, self-reflection, and planning. We find that most systems report promising case studies but lack standardized evaluation protocols and human validation. The survey argues that agentic backends can accelerate literature triage when paired with provenance tracking. A key limitation of the field is weak reproducibility across closed model versions.",
+    "expected": {
+      "methods": [
+        "systematic literature review",
+        "taxonomy"
+      ],
+      "datasets": [
+        "118 papers on agentic AI for scientific discovery"
+      ],
+      "key_claims": [
+        "agentic backends can accelerate literature triage when paired with provenance tracking"
+      ],
+      "results": [
+        "most systems report promising case studies but lack standardized evaluation protocols and human validation"
+      ],
+      "paper_type": "survey"
+    }
+  },
+  {
+    "paper_id": "P004",
+    "title": "CaloRecoBench: Benchmarking Machine Learning for Physics Event Reconstruction",
+    "abstract": "Physics event reconstruction with machine learning is difficult to compare across detector settings. We present CaloRecoBench, a benchmark suite that standardizes the LHC-Calorimeter and JetClass datasets with common train-test splits, metrics, and uncertainty reporting. The benchmark compares convolutional autoencoders, particle transformers, and differentiable simulators for calorimeter shower reconstruction. Particle transformers reduce energy reconstruction error by 9% while differentiable simulators improve calibration under distribution shift. The benchmark is limited by simplified detector geometry and does not yet include full trigger simulation.",
+    "expected": {
+      "methods": [
+        "convolutional autoencoders",
+        "particle transformers",
+        "differentiable simulators"
+      ],
+      "datasets": [
+        "LHC-Calorimeter",
+        "JetClass"
+      ],
+      "key_claims": [
+        "standardized physics benchmarks make event reconstruction methods easier to compare"
+      ],
+      "results": [
+        "particle transformers reduce energy reconstruction error by 9%",
+        "differentiable simulators improve calibration under distribution shift"
+      ],
+      "paper_type": "benchmark"
+    }
+  },
+  {
+    "paper_id": "P005",
+    "title": "Generalization Bounds for Contrastive Biomedical Representation Learning",
+    "abstract": "Contrastive pretraining is widely used for biomedical representation learning, yet its behavior under label shift is poorly understood. We derive generalization bounds under a latent disease factor model using Rademacher complexity and PAC-Bayes analysis. The theory predicts that hard-negative sampling can amplify spurious correlations when disease prevalence changes between hospitals. Experiments on MIMIC-CXR and CheXpert corroborate the bound, showing up to 0.07 AUROC degradation under synthetic prevalence shift. A limitation is that the analysis assumes bounded feature norms and binary latent factors.",
+    "expected": {
+      "methods": [
+        "contrastive pretraining",
+        "latent disease factor model",
+        "Rademacher complexity",
+        "PAC-Bayes analysis"
+      ],
+      "datasets": [
+        "MIMIC-CXR",
+        "CheXpert"
+      ],
+      "key_claims": [
+        "hard-negative sampling can amplify spurious correlations when disease prevalence changes"
+      ],
+      "results": [
+        "up to 0.07 AUROC degradation under synthetic prevalence shift"
+      ],
+      "paper_type": "theoretical"
+    }
+  }
+]

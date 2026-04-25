@@ -1,0 +1,114 @@
+[
+  {
+    "paper_id": "2509_07801v4",
+    "title": "SciNLP: A Domain Specific Benchmark for Full Text Scientific Entity and Relation Extraction in NLP",
+    "paper_type": "benchmark",
+    "methods": [
+      "SciBERT",
+      "named entity recognition",
+      "relation extraction",
+      "fine-tuning",
+      "GROBID",
+      "PL-Marker",
+      "taxonomy"
+    ],
+    "datasets": [
+      "ACL Anthology",
+      "SciNLP",
+      "SciERC",
+      "SciIE",
+      "SQuAD"
+    ],
+    "key_claims": [
+      "We introduce the SciNLP benchmark dataset, the first gold-standard annotated corpus specifically designed for scientific entity and relation extraction tasks in the NLP domain",
+      "To address this limitation, we introduce SciNLP\u2014a specialized benchmark for full-text entity and relation extraction in the Natural Language Processing (NLP) domain",
+      "Unlike cross-disciplinary or abstract-level datasets, SciNLP preserves full-text scientific context through document-level annotation, providing critical support for models to capture crossparagraph semantic dependencies",
+      "In summary, while SciNLP effectively supports the training of complex models for entity recognition, its current annotation density limits the extent to which graph-based models can fully realize their potential advantages in relation modeling, pointing to a clear direction for future improvements",
+      "Experimental results demonstrate that models trained on SciNLP significantly outperform sentence-level settings in document-context modeling"
+    ],
+    "results": [
+      "For instance, the PLMarker model achieves a 17.62 point improvement on the strict relation classification (Rel+) task compared to the cross-disciplinary SciERC dataset, validating the enhanced capability of domain-specific annotation for complex relation reasoning",
+      "For instance, the PL-Marker model achieves a 1.17 percentage point gain on the Rel+ task under document-level training versus sentence-level training, while RE metrics show even greater enhancements, underscoring the critical role of cross-sentence contextual information in supporting complex",
+      "As demonstrated in Table 3, models trained on the full-text variant achieved superior performance in capturing cross-paragraph scientific logic and fine-grained relationships, validating the necessity of full-text annotation for robust scientific information extraction",
+      "Anchored in comprehensive semantic units from 60 ACL proceedings (2001-2024), the corpus achieves granular annotation of 6,409 entities and 1,648 relations",
+      "Systematic analysis of the ablation study results in Table 3 reveals the following key findings: First, in document-level context modeling, all models exhibit significantly superior performance on the full-text annotated dataset compared to sentencelevel settings, with SciRE demonstrating the most"
+    ],
+    "limitations": [
+      "Limitations While SciNLP holds pioneering value as the first full-text annotated dataset for the NLP domain, it exhibits several limitations: First, in terms of dataset scale, SciNLP\u2019s entity and relation coverage is smaller compared to cross-domain resources"
+    ],
+    "embedding_ready_summary": "This paper is classified as benchmark. It uses SciBERT, named entity recognition, and relation extraction to extract the SciNLP benchmark dataset, the first gold-standard annotated corpus specifically designed for scientific entity and relation extraction tasks in the NLP domain. It evaluates on ACL Anthology, SciNLP, SciERC, and SciIE. Key result: For instance, the PLMarker model achieves a 17.62 point improvement on the strict relation classification (Rel+) task compared to the cross-disciplinary SciERC dataset. Main limitation: While SciNLP holds pioneering value as the first full-text annotated dataset for the NLP domain, it exhibits several limitations.",
+    "confidence": 0.715
+  },
+  {
+    "paper_id": "2510_04749v1",
+    "title": "LLM Based Information Extraction to Support Scientific Literature Research and Publication Workflows",
+    "paper_type": "survey",
+    "methods": [
+      "large language models (LLMs)",
+      "in-context learning",
+      "embedding",
+      "GPT-3",
+      "Llama",
+      "LoRA",
+      "BERT"
+    ],
+    "datasets": [
+      "arXiv"
+    ],
+    "key_claims": [
+      "We demonstrate the feasibility of in-context learning and open-weights models for these use-cases and publish our code to boost independent development of transparent services",
+      "Our research, conducted within the German National Research Data Infrastructure for and with Computer Science (NFDIxCS) project, seeks to support FAIR (Findable, Accessible, Interoperable, and Reusable) principles in scientific publishing"
+    ],
+    "results": [
+      "We evaluated model performance against a gold-standard dataset of 122 manually annotated papers",
+      "Feedback from our pilot user study on the prototype demo UI was positive (88% satisfaction with extracted concepts), indicating the potential utility of the approach",
+      "Few-shot examples seemed to improve the performance of the models in tasks where specific categorial answers were needed and on the free-text extractions"
+    ],
+    "limitations": [
+      "In computer science, publications are often accompanied by software artifacts and datasets for reproducibility, but their management frequently lacks standardization and fails to meet FAIR principles"
+    ],
+    "embedding_ready_summary": "This paper is classified as survey. It uses large language models (LLMs), in-context learning, and embedding to extract the feasibility of in-context learning and open-weights models for these use-cases. It evaluates on arXiv. Key result: We evaluated model performance against a gold-standard dataset of 122 manually annotated papers. Main limitation: In computer science, publications are often accompanied by software artifacts and datasets for reproducibility, but their management frequently lacks standardization.",
+    "confidence": 0.905
+  },
+  {
+    "paper_id": "s41467_024_45563_x",
+    "title": "Structured information extraction from scientific text with large language models",
+    "paper_type": "empirical",
+    "methods": [
+      "large language models (LLMs)",
+      "MatBERT",
+      "named entity recognition",
+      "sequence-to-sequence",
+      "Llama-2",
+      "GPT-3"
+    ],
+    "datasets": [
+      "MatBERT",
+      "MOF"
+    ],
+    "key_claims": [
+      "Here, we present a simple approach to joint named entity recognition and relation extraction and demonstrate how pretrained large language models (GPT-3, Llama-2) can befine-tuned to extract useful records of complex scientific knowledge",
+      "Using a proprietary LLM such as GPT-3 through an online API enables the LLM in our method to be treated as a\u201cblack box\", and abstracting away LLMfinetuning details allows researchers to focus entirely on their domainspecific information extraction tasks",
+      "For the DopingExtra-English schema, we introduce two additional entities: modifiers and result, without explicit linking (i.e., NER only)",
+      "To better address scoring of these fuzzy tasks, we introduce an adjusted score based on a domain expert\u2019s manual evaluation of whether the information extracted is a valid representation of the information actually contained in the passage",
+      "Discussion Overall, we find excellent performance on three diverse tasks for materials science and engineering: solid-state impurity doping, metal-organic frameworks, and general materials relations",
+      "We show the time taken for a domain expert to annotate new abstracts for the general materials chemistry task with assistance from intermediate (partially-trained) LLM-NERRE models on a (a) word basis, (b) material entry basis, and (c) token basis"
+    ],
+    "results": [
+      "Of the two baselines, the seq2rel model achieves higher precision (0.420) and recall (0.605) resulting inF 1 = 0.496, which is slightly higher than MatBERT-Proximity (0.390) but substantially lower than any of the LLM-NERRE models",
+      "Because this joint task involves both named-entity recognition and relation extraction, it reflects both the NER and RE performance of the models (a relation cannot be correctly identified if the entities are not correct.) GPT-3 achieves the highestF 1 scores for the General and MOF tasks across",
+      "This method shows strong performance using both OpenAI\u2019sG P T - 3 (closed source) and Llama-2 (open access) on both sentence-level and document-level materials information extraction",
+      "A similarfinding occurs for the MOF task, where the name-application (F1 = 0.573) and name-guest species (F1 = 0.616) relationships are extracted most accurately",
+      "Results were evaluated using a 10% random sample for validation, and this procedure was averaged overfive trials using different random train/validation splits with no hyperparameter tuning"
+    ],
+    "limitations": [
+      "This limitation may be mitigated by increasing the token limit up to 2048 (GPT-3) or 4096 (Llama-2); we expect the token limitation will become less of a concern as the maximum token size of such models increase",
+      "Failures predominantly occur when the sample exceeds the prompt-completion token limit of the LLM (early termination), which in this work was 512-1024 tokens for both GPT-3 and Llama-2",
+      "Another limitation is the tendency of LLMs to generate or invent information that is not actually present in the input text, a phenomenon termed\u201challucination\" 53,54 in LLM literature",
+      "Moreover, machine learning models for direct property prediction are being increasingly employed as screening steps for materials discovery and design workflows 1-3,b u t this approach is limited by the amount of training data available in tabulated databases",
+      "One limitation of our model is that valid output schema formatting is not rigorously enforced in the generation step"
+    ],
+    "embedding_ready_summary": "This paper is classified as empirical. It uses large language models (LLMs), MatBERT, and named entity recognition to extract a simple approach to joint named entity recognition and relation extraction. It evaluates on MatBERT and MOF. Key result: Of the two baselines, the seq2rel model achieves higher precision (0.420) and recall (0.605) resulting inF 1 = 0.496. Main limitation: This limitation may be mitigated by increasing the token limit up to 2048 (GPT-3) or 4096 (Llama-2).",
+    "confidence": 0.818
+  }
+]

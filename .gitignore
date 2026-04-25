@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local Python environments and build artifacts.
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Local run artifacts; keep outputs/example_output.json tracked.
+outputs/evaluation_summary.json
+outputs/output_quality_report.json
+outputs/structured_outputs.json
+outputs/real_paper_output.json
+outputs/real_papers_structured_outputs.json
+
+# Keep the placeholder, but do not push local paper PDFs/TXT files.
+data/real_papers/*
+!data/real_papers/.gitkeep
+
+# Large or temporary intermediate files.
+*.tmp
+*.log
+*.sqlite
+*.db
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.parquet
